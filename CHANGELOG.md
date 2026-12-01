@@ -1,5 +1,11 @@
 # Changelog
 
+## Website package 2026-12-01-r1 — December 1, 2026
+
+The website's December 1 source review adds written-order context for Cleco U-37963 and Babel–Webre U-37812 and SEC provenance for the existing LAIS-0345 record. The [Evidence page](https://louisianaaihub.com/evidence) reports 1,017 preserved source files, including 400 SourceReference PDFs. GRID-LA qualifies for provisional review and has no accepted LAIS identifier.
+
+The post-purge verification of Cloudflare Worker version 263 confirmed the indexing directive on six source notes, all 47 canonical sitemap URLs, and the exact four Ledger distribution files. The accepted dataset is `2026-11-24-r1` with 328 records, including 321 LOGGED and 7 CORRECTED, through LAIS-0350.
+
 ## Website package 2026-11-27-r1 — November 27, 2026
 
 The accepted dataset remains `2026-11-24-r1`: 328 occupied records, 321 LOGGED / 7 CORRECTED, through LAIS-0350. This website release reconciles Evidence's visible inventory to 1,008 preserved source files and 400 reference PDFs (998 baseline files + 8 provisional files + 2 context records), preserves individual source-file titles and raw-file destinations in search, labels source notes separately, and resolves the shared NASA/NIST transaction-count response by its registered context. These display and discovery changes do not change dataset bytes, accepted IDs, frozen historical records, monetary treatment or governing use terms.
