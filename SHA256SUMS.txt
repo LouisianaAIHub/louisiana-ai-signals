@@ -1,3 +1,3 @@
-19fea0c5b0ea2603eda13d662e63904acde509543f1b5256c022aee589b2dbeb  louisiana-ai-signals-public-ledger.csv
-41e8e590e51d98dcffd66b431f709edb9b6e769d294a7239eb82c5ed9becb37c  louisiana-ai-signals-public-ledger.json
-058ac3f81fbe53e70099925e9c530ebf3ae57c84316dc51e961594178929be1e  louisiana-ai-signals-public-ledger-manifest.json
+c66bb6b41d17d065a5347473fa6c2fb44942659ac6fc5b9a2e2a4f5d2aeaaf69  louisiana-ai-signals-public-ledger.csv
+68e353cb2c38bf720ca774caad3c3dda832ae52c19d33f7cb8d9b7f13ca44b53  louisiana-ai-signals-public-ledger.json
+0b25a8b9892d50af98d241dee8d73da1cbfeed8a48f10a4a9c0bf43cbdb528d0  louisiana-ai-signals-public-ledger-manifest.json

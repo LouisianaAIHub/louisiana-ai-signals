@@ -8,9 +8,9 @@
   },
   "canonical_ledger_url": "https://louisianaaihub.com/ledger",
   "citation_and_use_url": "https://louisianaaihub.com/citation-use",
-  "snapshot_date": "2026-11-24",
-  "dataset_version": "2026-11-24-r1",
-  "generated_date": "2026-11-24",
+  "snapshot_date": "2026-12-02",
+  "dataset_version": "2026-12-02-r1",
+  "generated_date": "2026-12-02",
   "record_count": 328,
   "lais_range": {
     "first": "LAIS-0001",
@@ -23,15 +23,15 @@
       "filename": "louisiana-ai-signals-public-ledger.csv",
       "url": "https://louisianaaihub.com/data/louisiana-ai-signals-public-ledger.csv",
       "media_type": "text/csv",
-      "bytes": 234360,
-      "sha256": "19fea0c5b0ea2603eda13d662e63904acde509543f1b5256c022aee589b2dbeb"
+      "bytes": 234399,
+      "sha256": "c66bb6b41d17d065a5347473fa6c2fb44942659ac6fc5b9a2e2a4f5d2aeaaf69"
     },
     {
       "filename": "louisiana-ai-signals-public-ledger.json",
       "url": "https://louisianaaihub.com/data/louisiana-ai-signals-public-ledger.json",
       "media_type": "application/json",
-      "bytes": 483423,
-      "sha256": "41e8e590e51d98dcffd66b431f709edb9b6e769d294a7239eb82c5ed9becb37c"
+      "bytes": 483364,
+      "sha256": "68e353cb2c38bf720ca774caad3c3dda832ae52c19d33f7cb8d9b7f13ca44b53"
     }
   ],
   "logged_signal_count": 321,

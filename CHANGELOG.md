@@ -1,5 +1,9 @@
 # Changelog
 
+## Dataset 2026-12-02-r1 and website 2026-12-07-r3
+
+The December 2 snapshot revises the title and source reference for LAIS-0341. The 328 occupied IDs, original source dates, statuses, and monetary treatment are preserved. The December 7 website release updates context, source discovery, and date labels. November 24 remains the last Ledger addition.
+
 ## Website package 2026-12-01-r1 — December 1, 2026
 
 The website's December 1 source review adds written-order context for Cleco U-37963 and Babel–Webre U-37812 and SEC provenance for the existing LAIS-0345 record. The [Evidence page](https://louisianaaihub.com/evidence) reports 1,017 preserved source files, including 400 SourceReference PDFs. GRID-LA qualifies for provisional review and has no accepted LAIS identifier.

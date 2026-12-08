@@ -10,15 +10,15 @@ Official versioned public distribution of the **Louisiana AI Signals — Public 
 * **Dataset ID:** `louisiana-ai-signals-public-ledger`
 * **Publisher:** Louisiana AI Hub, LLC
 * **Canonical Ledger:** https://louisianaaihub.com/ledger
-* **Current snapshot date:** 2026-11-24
-* **Current dataset version:** `2026-11-24-r1`
+* **Current snapshot date:** 2026-12-02
+* **Current dataset version:** `2026-12-02-r1`
 * **Current record range:** `LAIS-0001` through `LAIS-0350`
 * **Current record count:** 328
 * **Current status composition:** 321 `LOGGED` / 7 `CORRECTED`
 
-The November 24 dataset incorporates seven records beyond the prior November 21 snapshot: England Authority's amended Delta Forge 1 authorization; Applied Digital's $300 million delayed-draw bridge facility; three historical FUEL AI/ML awards; and two historical LSU-led NSF awards. Original source dates are retained. November 23 is the latest accepted source date; November 24 is the dataset/release-review date. The financing facility is non-additive and excluded from monetary rollups; award allocations and federal obligations are not expenditure.
+The December 2 dataset corrects the title and source reference for LAIS-0341. The latest accepted source date is November 23. November 24 was the last Ledger addition.
 
-The current website release is `2026-12-01-r1`. The accepted dataset is `2026-11-24-r1`. The December 1 source review documents the Cleco U-37963 and Babel–Webre U-37812 written orders and SEC provenance for the existing LAIS-0345 record. GRID-LA is provisional and falls outside the accepted Ledger exports and monetary totals. See the [Changelog](CHANGELOG.md) and the Hub’s [Verified Changes](https://louisianaaihub.com/louisiana-ai-news).
+The current website release is `2026-12-07-r3`. The accepted dataset is `2026-12-02-r1`. See the [Changelog](CHANGELOG.md) and [Verified Changes](https://louisianaaihub.com/louisiana-ai-news).
 
 ## Authority and scope
 
