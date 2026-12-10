@@ -18,7 +18,7 @@ Official versioned public distribution of the **Louisiana AI Signals — Public 
 
 The December 2 dataset corrects the title and source reference for LAIS-0341. The latest accepted source date is November 23. November 24 was the last Ledger addition.
 
-The current website release is `2026-12-08-r2`, with updated citation controls and a [For Journalists](https://louisianaaihub.com/for-journalists) page. The latest evidence context update was December 7, 2026. The accepted dataset is `2026-12-02-r1`. See the [Changelog](CHANGELOG.md) and [Verified Changes](https://louisianaaihub.com/louisiana-ai-news).
+The website carries release label `2026-12-08-r2`. Cloudflare build 288, deployed December 9, 2026, restores browser navigation and Search, updates page layouts, and adds secondary reporting beneath the official Jefferson Davis Parish ordinance citation. The December 9 source archive update adds three Starbase documents. These website changes leave the accepted dataset `2026-12-02-r1` and all four distribution files unchanged. See [Verified Changes](https://louisianaaihub.com/louisiana-ai-news), [Evidence](https://louisianaaihub.com/evidence), and the [dataset changelog](CHANGELOG.md).
 
 ## Authority and scope
 
