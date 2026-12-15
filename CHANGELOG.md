@@ -1,5 +1,11 @@
 # Changelog
 
+## Website package 2026-12-14-r2 — December 14, 2026
+
+The December 14 website update adds 17 source files, ten notes and ten SourceReference PDFs. The [Evidence archive](https://louisianaaihub.com/evidence) now contains 1,091 files, including 418 SourceReference PDFs. The follow-up release corrects the website context date on the Ledger, aligns Search and page metadata with the archive, and adds direct publisher citations for Delta Forge 1 and Evest.
+
+The accepted dataset remains `2026-12-02-r1` with 328 records, including 321 LOGGED and seven CORRECTED. The CSV, JSON, manifest and checksum file are unchanged.
+
 ## Dataset 2026-12-02-r1 and website 2026-12-07-r3
 
 The December 2 snapshot revises the title and source reference for LAIS-0341. The 328 occupied IDs, original source dates, statuses, and monetary treatment are preserved. The December 7 website release updates context, source discovery, and date labels. November 24 remains the last Ledger addition.
