@@ -18,7 +18,7 @@ Official versioned public distribution of the **Louisiana AI Signals — Public 
 
 The December 2 dataset corrects the title and source reference for LAIS-0341. The latest accepted source date is November 23. November 24 was the last Ledger addition.
 
-The December 14 website release `2026-12-14-r2` updates project and regulatory notes, corrects the website context date on the Ledger and reconciles archive counts in Search and page metadata. The accepted dataset remains `2026-12-02-r1`. All four distribution files are unchanged. See [Verified Changes](https://louisianaaihub.com/louisiana-ai-news), [Evidence](https://louisianaaihub.com/evidence), and the [dataset changelog](CHANGELOG.md).
+The December 14 website release `2026-12-14-r2` updates project and regulatory notes, corrects the website context date on the Ledger and reconciles archive counts in Search and page metadata. Cloudflare build 293 fixes a display issue that could leave an old date or repeat part of a date in page footers. The accepted dataset remains `2026-12-02-r1`. All four distribution files are unchanged. See [Verified Changes](https://louisianaaihub.com/louisiana-ai-news), [Evidence](https://louisianaaihub.com/evidence), and the [dataset changelog](CHANGELOG.md).
 
 ## Authority and scope
 

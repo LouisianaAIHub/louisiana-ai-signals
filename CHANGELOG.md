@@ -1,5 +1,9 @@
 # Changelog
 
+## Website maintenance — December 14, 2026
+
+Cloudflare build 293 corrects how the website displays footer dates when a page arrives in multiple parts. The website release remains `2026-12-14-r2`. The 328 records in dataset `2026-12-02-r1` and the CSV, JSON, manifest and checksum file are unchanged.
+
 ## Website package 2026-12-14-r2 — December 14, 2026
 
 The December 14 website update adds 17 source files, ten notes and ten SourceReference PDFs. The [Evidence archive](https://louisianaaihub.com/evidence) now contains 1,091 files, including 418 SourceReference PDFs. The follow-up release corrects the website context date on the Ledger, aligns Search and page metadata with the archive, and adds direct publisher citations for Delta Forge 1 and Evest.
