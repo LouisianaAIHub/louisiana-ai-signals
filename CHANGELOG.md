@@ -1,5 +1,19 @@
 # Changelog
 
+## Dataset and website 2026-12-16-r1 — December 16, 2026
+
+The accepted Public Ledger contains 333 occupied identifiers (326 LOGGED, seven CORRECTED) through LAIS-0355. Five newly accepted records are:
+
+- LAIS-0351: historical Queen Bee 4 HPC disclosure, dated August 7, 2024; no amount.
+- LAIS-0352: Aeero / Grambling institutional award, $10,000.
+- LAIS-0353: Glint / ULM institutional award, $5,000; Threshold is an alias, not a second award.
+- LAIS-0354: Entergy-reported Cottonwood acquisition authority; not a closing.
+- LAIS-0355: Entergy-reported Evest U-37882 approval; planned power, not delivery or campus demand.
+
+All 328 previously published records are preserved apart from the distribution version field. The 22 unoccupied historical identifiers and seven correction statuses remain unchanged. The $15,000 increase represents two institutional awards, not private investment. The Evidence archive contains 1,120 preserved source files, including 426 SourceReference PDFs.
+
+Cloudflare build 294 was checked after the cache purge. The four public distribution files match the approved release byte for byte. Bounded HTTP, application interaction, endpoint and internal-reference checks passed within their tested scope. These checks do not establish unlimited production load capacity or formal legal or accessibility certification.
+
 ## Website maintenance — December 14, 2026
 
 Cloudflare build 293 corrects how the website displays footer dates when a page arrives in multiple parts. The website release remains `2026-12-14-r2`. The 328 records in dataset `2026-12-02-r1` and the CSV, JSON, manifest and checksum file are unchanged.

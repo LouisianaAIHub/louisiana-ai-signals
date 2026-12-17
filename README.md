@@ -10,15 +10,15 @@ Official versioned public distribution of the **Louisiana AI Signals — Public 
 * **Dataset ID:** `louisiana-ai-signals-public-ledger`
 * **Publisher:** Louisiana AI Hub, LLC
 * **Canonical Ledger:** https://louisianaaihub.com/ledger
-* **Current snapshot date:** 2026-12-02
-* **Current dataset version:** `2026-12-02-r1`
-* **Current record range:** `LAIS-0001` through `LAIS-0350`
-* **Current record count:** 328
-* **Current status composition:** 321 `LOGGED` / 7 `CORRECTED`
+* **Current snapshot date:** 2026-12-16
+* **Current dataset version:** `2026-12-16-r1`
+* **Current record range:** `LAIS-0001` through `LAIS-0355`
+* **Current record count:** 333
+* **Current status composition:** 326 `LOGGED` / 7 `CORRECTED`
 
-The December 2 dataset corrects the title and source reference for LAIS-0341. The latest accepted source date is November 23. November 24 was the last Ledger addition.
+The December 16 dataset adds five accepted source-dated signals (LAIS-0351–0355), preserves all 328 previously published records and seven corrections, and retains the non-contiguous identifier history. The latest accepted source date is December 16. The only new monetary treatment is $15,000 in two institutional awards; no additional private investment is accepted.
 
-The December 14 website release `2026-12-14-r2` updates project and regulatory notes, corrects the website context date on the Ledger and reconciles archive counts in Search and page metadata. Cloudflare build 293 fixes a display issue that could leave an old date or repeat part of a date in page footers. The accepted dataset remains `2026-12-02-r1`. All four distribution files are unchanged. See [Verified Changes](https://louisianaaihub.com/louisiana-ai-news), [Evidence](https://louisianaaihub.com/evidence), and the [dataset changelog](CHANGELOG.md).
+Website release `2026-12-16-r1` (Cloudflare build 294) includes 1,120 preserved source files, including 426 SourceReference PDFs. After the cache purge, the four public distribution files were verified against the approved package. See [Verified Changes](https://louisianaaihub.com/louisiana-ai-news), [Evidence](https://louisianaaihub.com/evidence), and the [dataset changelog](CHANGELOG.md).
 
 ## Authority and scope
 
@@ -28,7 +28,7 @@ It is **not** an independent system of record. The Public Ledger at LouisianaAIH
 
 Louisiana AI Signals records use stable `LAIS-####` identifiers. The same LAIS identifier is retained across LouisianaAIHub.com and approved external distributions.
 
-Identifiers are stable and may be non-contiguous. The current snapshot contains 328 occupied historical records within the range `LAIS-0001` through `LAIS-0350`; record count must not be inferred from the highest identifier.
+Identifiers are stable and may be non-contiguous. The current snapshot contains 333 occupied historical records within the range `LAIS-0001` through `LAIS-0355`; record count must not be inferred from the highest identifier.
 
 This repository is limited to the **Louisiana AI Signals / Public Ledger** dataset.
 
