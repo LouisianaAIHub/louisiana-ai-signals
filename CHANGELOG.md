@@ -2,6 +2,8 @@
 
 ## Website maintenance — December 20, 2026
 
+Cloudflare build 296 updated seven research and inquiry pages and the citation dialog. Post-purge checks confirmed that all 333 records, the source inventory and the four distribution files remain unchanged. The dataset remains at `2026-12-16-r1`.
+
 Cloudflare build 295 reduced the file size of the shared header image without changing its pixels. The website content and dataset remain at `2026-12-16-r1`. Post-purge checks confirmed that the CSV, JSON, manifest and checksum file are unchanged.
 
 ## Dataset and website 2026-12-16-r1 — December 16, 2026
