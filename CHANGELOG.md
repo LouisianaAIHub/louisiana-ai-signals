@@ -1,5 +1,11 @@
 # Changelog
 
+## Website package 2026-12-20-r1 — December 20, 2026
+
+Cloudflare build 297 updates the [Cleco hearing schedule](https://louisianaaihub.com/louisiana-ai-news#dec20-cleco) and records the [amended New Orleans zoning motion](https://louisianaaihub.com/louisiana-ai-news#dec20-orleans). The scheduling notice grants no project approval. The Council directed ordinance drafting. Enactment remains unverified.
+
+Seven supporting files bring the archive to 1,127 files, including 428 SourceReference PDFs. Post-purge checks confirmed that the CSV, JSON, manifest and checksum file still match dataset `2026-12-16-r1` byte for byte. All 333 records retain their identifiers and statuses.
+
 ## Website maintenance — December 20, 2026
 
 Cloudflare build 296 updated seven research and inquiry pages and the citation dialog. Post-purge checks confirmed that all 333 records, the source inventory and the four distribution files remain unchanged. The dataset remains at `2026-12-16-r1`.
