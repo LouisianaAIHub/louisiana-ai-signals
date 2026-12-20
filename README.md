@@ -18,7 +18,7 @@ Official versioned public distribution of the **Louisiana AI Signals — Public 
 
 The December 16 dataset adds five accepted source-dated signals (LAIS-0351–0355), preserves all 328 previously published records and seven corrections, and retains the non-contiguous identifier history. The latest accepted source date is December 16. The only new monetary treatment is $15,000 in two institutional awards; no additional private investment is accepted.
 
-Website release `2026-12-16-r1` (Cloudflare build 294) includes 1,120 preserved source files, including 426 SourceReference PDFs. After the cache purge, the four public distribution files were verified against the approved package. See [Verified Changes](https://louisianaaihub.com/louisiana-ai-news), [Evidence](https://louisianaaihub.com/evidence), and the [dataset changelog](CHANGELOG.md).
+Website release `2026-12-16-r1` was published with Cloudflare build 294 and includes 1,120 preserved source files, including 426 SourceReference PDFs. Build 295 optimized the shared header image. After the cache purge, all four public distribution files still matched the approved package byte for byte. See [Verified Changes](https://louisianaaihub.com/louisiana-ai-news), [Evidence](https://louisianaaihub.com/evidence), and the [dataset changelog](CHANGELOG.md).
 
 ## Authority and scope
 

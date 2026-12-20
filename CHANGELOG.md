@@ -1,5 +1,9 @@
 # Changelog
 
+## Website maintenance — December 20, 2026
+
+Cloudflare build 295 reduced the file size of the shared header image without changing its pixels. The website content and dataset remain at `2026-12-16-r1`. Post-purge checks confirmed that the CSV, JSON, manifest and checksum file are unchanged.
+
 ## Dataset and website 2026-12-16-r1 — December 16, 2026
 
 The accepted Public Ledger contains 333 occupied identifiers (326 LOGGED, seven CORRECTED) through LAIS-0355. Five newly accepted records are:
