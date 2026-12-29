@@ -10,17 +10,13 @@ Official versioned public distribution of the **Louisiana AI Signals — Public 
 * **Dataset ID:** `louisiana-ai-signals-public-ledger`
 * **Publisher:** Louisiana AI Hub, LLC
 * **Canonical Ledger:** https://louisianaaihub.com/ledger
-* **Current snapshot date:** 2026-12-16
-* **Current dataset version:** `2026-12-16-r1`
-* **Current record range:** `LAIS-0001` through `LAIS-0355`
-* **Current record count:** 333
-* **Current status composition:** 326 `LOGGED` / 7 `CORRECTED`
+* **Current snapshot date:** 2026-12-27
+* **Current dataset version:** `2026-12-27-r1`
+* **Current record range:** `LAIS-0001` through `LAIS-0358`
+* **Current record count:** 336
+* **Current status composition:** 329 `LOGGED` / 7 `CORRECTED`
 
-The December 16 dataset adds five accepted source-dated signals (LAIS-0351–0355), preserves all 328 previously published records and seven corrections, and retains the non-contiguous identifier history. The latest accepted source date is December 16. The only new monetary treatment is $15,000 in two institutional awards; no additional private investment is accepted.
-
-Website release `2026-12-16-r1` was published with Cloudflare build 294 and includes 1,120 preserved source files, including 426 SourceReference PDFs. Build 295 optimized the shared header image. Build 296 updated research pages, email draft controls and the citation dialog. After the cache purge, all four public distribution files still matched the approved package byte for byte.
-
-Website release `2026-12-20-r1` (Cloudflare build 297) updates the Cleco hearing schedule and New Orleans zoning coverage. The Evidence archive now contains 1,127 files, including 428 SourceReference PDFs. All 333 Ledger records and the four dataset files remain unchanged. See [Verified Changes](https://louisianaaihub.com/louisiana-ai-news), [Evidence](https://louisianaaihub.com/evidence), and the [dataset changelog](CHANGELOG.md).
+The December 27 edition adds historical awards LAIS-0357 and LAIS-0358. It identifies December 9 as the announcement date for LAIS-0356 and preserves all seven correction histories. The latest accepted source date remains December 16, 2026. Commission minutes and a Vermilion permit filing supply context only.
 
 ## Authority and scope
 
@@ -30,7 +26,7 @@ It is **not** an independent system of record. The Public Ledger at LouisianaAIH
 
 Louisiana AI Signals records use stable `LAIS-####` identifiers. The same LAIS identifier is retained across LouisianaAIHub.com and approved external distributions.
 
-Identifiers are stable and may be non-contiguous. The current snapshot contains 333 occupied historical records within the range `LAIS-0001` through `LAIS-0355`; record count must not be inferred from the highest identifier.
+Identifiers are stable and may be non-contiguous. The current snapshot contains 336 occupied historical records within the range `LAIS-0001` through `LAIS-0358`; record count must not be inferred from the highest identifier.
 
 This repository is limited to the **Louisiana AI Signals / Public Ledger** dataset.
 

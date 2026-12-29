@@ -8,13 +8,13 @@
   },
   "canonical_ledger_url": "https://louisianaaihub.com/ledger",
   "citation_and_use_url": "https://louisianaaihub.com/citation-use",
-  "snapshot_date": "2026-12-16",
-  "dataset_version": "2026-12-16-r1",
-  "generated_date": "2026-12-16",
-  "record_count": 333,
+  "snapshot_date": "2026-12-27",
+  "dataset_version": "2026-12-27-r1",
+  "generated_date": "2026-12-27",
+  "record_count": 336,
   "lais_range": {
     "first": "LAIS-0001",
-    "last": "LAIS-0355"
+    "last": "LAIS-0358"
   },
   "system_of_record_note": "The Public Ledger at LouisianaAIHub.com/ledger remains the authoritative current system of record. External files are public distribution snapshots/convenience exports.",
   "integrity_note": "SHA-256 values verify whether a downloaded distribution matches this official snapshot; they do not prevent downstream modification.",
@@ -23,20 +23,20 @@
       "filename": "louisiana-ai-signals-public-ledger.csv",
       "url": "https://louisianaaihub.com/data/louisiana-ai-signals-public-ledger.csv",
       "media_type": "text/csv",
-      "bytes": 238280,
-      "sha256": "26927719ee1a3e01e953140404ced6f04cd0a5bc80861dc5447cf2c859759223"
+      "bytes": 241828,
+      "sha256": "df1f60d1ba3e2c7c75cd35fc9be4860ff77d06cc1b3899df73fd63a734f3efd6"
     },
     {
       "filename": "louisiana-ai-signals-public-ledger.json",
       "url": "https://louisianaaihub.com/data/louisiana-ai-signals-public-ledger.json",
       "media_type": "application/json",
-      "bytes": 490975,
-      "sha256": "a2d3193dac1855d677f413d8b3999bdbb1d3d9bdb5ab914e010867904d696360"
+      "bytes": 496680,
+      "sha256": "55fceb4af28b3897a7760345f5a6f65e81322856053d2f2744f2d34cefecba24"
     }
   ],
-  "logged_signal_count": 326,
+  "logged_signal_count": 329,
   "corrected_record_count": 7,
   "first_signal_id": "LAIS-0001",
-  "last_signal_id": "LAIS-0355",
+  "last_signal_id": "LAIS-0358",
   "identifier_note": "Identifiers are stable and non-contiguous; record_count counts occupied historical records."
 }

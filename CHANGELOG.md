@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-27-r1
+
+The website added LAIS-0356 on December 24. The December 27 distribution clarifies the approval announcement date and adds the 2024 NASA obligation as LAIS-0357 and 2026 NIH continuation as LAIS-0358. All prior IDs, amounts and seven corrected records are retained. The distribution version advances across all 336 rows. The 27-field contract is unchanged.
+
+
 ## Website package 2026-12-20-r1 — December 20, 2026
 
 Cloudflare build 297 updates the [Cleco hearing schedule](https://louisianaaihub.com/louisiana-ai-news#dec20-cleco) and records the [amended New Orleans zoning motion](https://louisianaaihub.com/louisiana-ai-news#dec20-orleans). The scheduling notice grants no project approval. The Council directed ordinance drafting. Enactment remains unverified.
