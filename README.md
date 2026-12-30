@@ -10,13 +10,18 @@ Official versioned public distribution of the **Louisiana AI Signals — Public 
 * **Dataset ID:** `louisiana-ai-signals-public-ledger`
 * **Publisher:** Louisiana AI Hub, LLC
 * **Canonical Ledger:** https://louisianaaihub.com/ledger
-* **Current snapshot date:** 2026-12-27
-* **Current dataset version:** `2026-12-27-r1`
-* **Current record range:** `LAIS-0001` through `LAIS-0358`
-* **Current record count:** 336
-* **Current status composition:** 329 `LOGGED` / 7 `CORRECTED`
+* **Current snapshot date:** 2026-12-30
+* **Current dataset version:** `2026-12-30-r1`
+* **Current record range:** `LAIS-0001` through `LAIS-0362`
+* **Current record count:** 340
+* **Current status composition:** 333 `LOGGED` / 7 `CORRECTED`
 
-The December 27 edition adds historical awards LAIS-0357 and LAIS-0358. It identifies December 9 as the announcement date for LAIS-0356 and preserves all seven correction histories. The latest accepted source date remains December 16, 2026. Commission minutes and a Vermilion permit filing supply context only.
+The December 30 snapshot adds four historical research records. The latest accepted source date remains December 16, 2026. Monetary totals are unchanged. Each new record links to an HTML source note with its supporting evidence.
+
+- [LAIS-0359](https://louisianaaihub.com/ledger#lais-0359) · NASA flood mapping prize · [Source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/flood-challenge)
+- [LAIS-0360](https://louisianaaihub.com/ledger#lais-0360) · Tulane vegetation study · [Source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/tulane-vegetation)
+- [LAIS-0361](https://louisianaaihub.com/ledger#lais-0361) · UL Lafayette A3H project · [Source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/aquatic-habitats)
+- [LAIS-0362](https://louisianaaihub.com/ledger#lais-0362) · UL Lafayette CubeSat research · [Source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/cubesat)
 
 ## Authority and scope
 
@@ -26,7 +31,7 @@ It is **not** an independent system of record. The Public Ledger at LouisianaAIH
 
 Louisiana AI Signals records use stable `LAIS-####` identifiers. The same LAIS identifier is retained across LouisianaAIHub.com and approved external distributions.
 
-Identifiers are stable and may be non-contiguous. The current snapshot contains 336 occupied historical records within the range `LAIS-0001` through `LAIS-0358`; record count must not be inferred from the highest identifier.
+Identifiers are stable and may be non-contiguous. The current snapshot contains 340 occupied historical records within the range `LAIS-0001` through `LAIS-0362`; record count must not be inferred from the highest identifier.
 
 This repository is limited to the **Louisiana AI Signals / Public Ledger** dataset.
 

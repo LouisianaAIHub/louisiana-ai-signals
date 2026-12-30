@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026-12-30-r1
+
+The Ledger contains 340 records through LAIS-0362, with 333 LOGGED and seven CORRECTED. All earlier records retain their identifiers, amounts and correction histories. Only the distribution version changed on the earlier rows. The 27 fields are unchanged.
+
+- [LAIS-0359](https://louisianaaihub.com/ledger#lais-0359) · 2025-09-26 · The $100,000 prize covers the team from UL Lafayette and Case Western Reserve University. The Louisiana share remains unknown. [Source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/flood-challenge)
+- [LAIS-0360](https://louisianaaihub.com/ledger#lais-0360) · 2026-03-05 · The selected Tulane project uses machine learning to study vegetation along the lower Mississippi River. The individual award amount is undisclosed. [Source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/tulane-vegetation)
+- [LAIS-0361](https://louisianaaihub.com/ledger#lais-0361) · 2026-04-27 · Louisiana Sea Grant selected a UL Lafayette student project to develop an AI water monitoring device. The individual award amount is undisclosed. [Source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/aquatic-habitats)
+- [LAIS-0362](https://louisianaaihub.com/ledger#lais-0362) · 2026-09-02 · UL Lafayette reported a $124,123 NASA-supported satellite research award. The university disclosure does not establish a direct federal obligation. [Source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/cubesat)
+
+The new records leave monetary totals unchanged. The [Ledger](https://louisianaaihub.com/ledger) now shows the same public award and workforce totals in its static summary and interactive table. The latest accepted source date remains December 16, 2026.
+
 ## 2026-12-27-r1
 
 The website added LAIS-0356 on December 24. The December 27 distribution clarifies the approval announcement date and adds the 2024 NASA obligation as LAIS-0357 and 2026 NIH continuation as LAIS-0358. All prior IDs, amounts and seven corrected records are retained. The distribution version advances across all 336 rows. The 27-field contract is unchanged.
