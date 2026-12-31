@@ -25,7 +25,9 @@ The December 30 snapshot adds four historical research records. The latest accep
 
 ## Website release
 
-[Website release `2026-12-30-r3`](https://louisianaaihub.com/release.json) updated the public evidence for Starbase Louisiana and Boyce. The Ledger remains at `2026-12-30-r1` with 340 records. All four public distribution files match the website byte for byte.
+[Current website release](https://louisianaaihub.com/release.json) · [Public project commitments](https://louisianaaihub.com/project-commitments) · [Project Intelligence](https://louisianaaihub.com/project-intelligence)
+
+The public tracker separates announced, obligated and delivered commitments. The Ledger remains at `2026-12-30-r1` with 340 records. The CSV, JSON, manifest and checksum file match the website byte for byte. The [changelog](CHANGELOG.md) records earlier evidence updates for Starbase Louisiana and Boyce.
 
 ## Authority and scope
 

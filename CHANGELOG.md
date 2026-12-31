@@ -1,5 +1,11 @@
 # Changelog
 
+## Website packages 2026-12-30-r4 and 2026-12-30-r5 — December 30, 2026
+
+Release r4 moved the [public project commitments tracker](https://louisianaaihub.com/project-commitments) to a dedicated page and updated links and search results for Starbase Louisiana. Release r5 updated the [Project Intelligence overview](https://louisianaaihub.com/project-intelligence) and the invitations that lead to it.
+
+The website releases left dataset `2026-12-30-r1` unchanged. All four distribution files match the published copies. The 340 record identifiers, statuses and correction history are unchanged.
+
 ## Website package 2026-12-30-r3 — December 30, 2026
 
 Cloudflare build 310 added a [Starbase Louisiana source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/spacex-orbital-compute) distinguishing orbital computing from terrestrial data-center capacity. The [Boyce correction](https://louisianaaihub.com/sources/2026-12-16-evidence/notes/england#boyce-correction) distinguishes the proposed $4 million schedule for Boyce or its designee from the separate $50 million trust schedule. The proposal alone does not establish payment.
