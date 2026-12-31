@@ -23,6 +23,10 @@ The December 30 snapshot adds four historical research records. The latest accep
 - [LAIS-0361](https://louisianaaihub.com/ledger#lais-0361) · UL Lafayette A3H project · [Source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/aquatic-habitats)
 - [LAIS-0362](https://louisianaaihub.com/ledger#lais-0362) · UL Lafayette CubeSat research · [Source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/cubesat)
 
+## Website release
+
+[Website release `2026-12-30-r3`](https://louisianaaihub.com/release.json) updated the public evidence for Starbase Louisiana and Boyce. The Ledger remains at `2026-12-30-r1` with 340 records. All four public distribution files match the website byte for byte.
+
 ## Authority and scope
 
 This repository is an official public distribution of Louisiana AI Signals.

@@ -1,5 +1,11 @@
 # Changelog
 
+## Website package 2026-12-30-r3 — December 30, 2026
+
+Cloudflare build 310 added a [Starbase Louisiana source note](https://louisianaaihub.com/sources/2026-12-30-evidence/notes/spacex-orbital-compute) distinguishing orbital computing from terrestrial data-center capacity. The [Boyce correction](https://louisianaaihub.com/sources/2026-12-16-evidence/notes/england#boyce-correction) distinguishes the proposed $4 million schedule for Boyce or its designee from the separate $50 million trust schedule. The proposal alone does not establish payment.
+
+After the cache purge, the CSV, JSON, manifest and checksum file matched dataset `2026-12-30-r1` byte for byte. All 340 records retain their identifiers and statuses, including seven corrected records.
+
 ## 2026-12-30-r1
 
 The Ledger contains 340 records through LAIS-0362, with 333 LOGGED and seven CORRECTED. All earlier records retain their identifiers, amounts and correction histories. Only the distribution version changed on the earlier rows. The 27 fields are unchanged.
