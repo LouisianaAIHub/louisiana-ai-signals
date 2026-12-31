@@ -1,5 +1,11 @@
 # Changelog
 
+## Website package 2026-12-31-r1 — December 31, 2026
+
+The [statewide comparison](https://louisianaaihub.com/louisiana-data-centers) shows five Louisiana data center project families by parish and status, with links to supporting records. It lists Cayman separately as a power project and distinguishes planned computing capacity, electricity demand and generation. Site search removed 17 shortcuts to retired page sections.
+
+Dataset `2026-12-30-r1` retains all 340 records, including seven corrected records. The CSV, JSON, manifest and checksum file are unchanged.
+
 ## Website packages 2026-12-30-r4 and 2026-12-30-r5 — December 30, 2026
 
 Release r4 moved the [public project commitments tracker](https://louisianaaihub.com/project-commitments) to a dedicated page and updated links and search results for Starbase Louisiana. Release r5 updated the [Project Intelligence overview](https://louisianaaihub.com/project-intelligence) and the invitations that lead to it.
